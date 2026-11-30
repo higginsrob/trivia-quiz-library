@@ -1,5 +1,15 @@
-These questions are licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0):
-https://creativecommons.org/licenses/by-sa/4.0/legalcode
+There is no single licence for this collection. The "source" of each question says which one applies to it.
 
-Questions with "source": "opentdb" come from Open Trivia DB (https://opentdb.com), under the same licence, and may have
-been changed. Questions with "source": "ai" were written by a language model.
+- "opentdb": Open Trivia DB (https://opentdb.com), CC BY-SA 4.0
+- "ai": written by a language model, CC BY-SA 4.0
+- "triviaapi": The Trivia API (https://the-trivia-api.com), CC BY-NC 4.0
+- "opentriviaqa": OpenTriviaQA (https://github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0
+- "opentrivia": OpenTrivia (David Dingess) (https://github.com/David-Dingess/OpenTrivia), CC BY 4.0
+- "openquizcommons": Open Quiz Commons (https://github.com/prahladyeri/open-quiz-commons), CC BY-SA 4.0
+
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/legalcode
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+CC BY-NC 4.0: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+Questions from CC BY-NC 4.0 sources may not be used commercially. Remove their lines before any commercial use.
+Questions from any source may have been changed: reworded, re-rated, moved to another topic or retired.
